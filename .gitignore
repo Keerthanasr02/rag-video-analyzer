@@ -1,0 +1,26 @@
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+backend/.env
+
+# ChromaDB
+backend/chroma_db/
+
+# Downloads
+backend/downloads/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Next.js
+.next/
+frontend/.next/
+
+# VS Code
+.vscode/

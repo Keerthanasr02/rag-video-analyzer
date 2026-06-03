@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+langchain
+langchain-core
+langchain-groq
+langchain-text-splitters
+langgraph
+python-dotenv
+yt-dlp
+youtube-transcript-api
+groq
